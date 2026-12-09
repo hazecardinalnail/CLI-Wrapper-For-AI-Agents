@@ -30,4 +30,4 @@ To get started with the tool, head over to the releases page to download the lat
 ## License
 
 This project is licensed under the terms included in the repository.
-                    
+                     
